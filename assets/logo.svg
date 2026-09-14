@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572 128">
+<rect x="4" y="4" width="120" height="120" rx="30" fill="#0D0E16"/>
+<polyline points="42,44 22,64 42,84" fill="none" stroke="#6F5CFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="50,44 64,84 78,44" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="86,44 106,64 86,84" fill="none" stroke="#6F5CFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,30 200,100 228,30" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244,70 268,70" fill="none" stroke="#6F5CFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="296,30 296,98" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="361" cy="70" r="28" fill="none" stroke="#0D0E16" stroke-width="17"/>
+<polyline points="389,42 389,98" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="426,30 426,98" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="454" cy="70" r="28" fill="none" stroke="#0D0E16" stroke-width="17"/>
+<path d="M 543.0 56.0 C 545.0 46.0 538.0 42.0 529.0 42.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+<path d="M 529.0 42.0 C 515.0 42.0 510.0 50.0 512.0 56.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+<path d="M 512.0 56.0 C 514.0 62.0 521.0 64.0 528.0 66.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+<path d="M 528.0 66.0 C 537.0 68.0 542.0 72.0 542.0 79.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+<path d="M 542.0 79.0 C 542.0 89.0 535.0 95.0 526.0 95.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+<path d="M 526.0 95.0 C 517.0 95.0 510.0 90.0 510.0 81.0" fill="none" stroke="#0D0E16" stroke-width="17" stroke-linecap="round"/>
+</svg>
